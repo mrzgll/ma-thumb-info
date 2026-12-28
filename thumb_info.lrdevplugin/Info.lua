@@ -17,8 +17,9 @@ return {
     LrPluginInfoProvider = 'InfoProvider.lua',
 
     -- uncomment the following 2 lines if you want to use the plugin from the Toolbox plugin manager
-    -- LrInitPlugin = 'ToolboxInit.lua',
-    -- LrForceInitPlugin = true,
+    LrInitPlugin = 'ToolboxInit.lua',
+    LrForceInitPlugin = true,
+    LrPluginInfoUrl = 'https://onslowphotography.com/en/thumbnail-info/',
 
     LrLibraryMenuItems = {
         {
